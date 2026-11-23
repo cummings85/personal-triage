@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Triage</title>
+<meta name="apple-mobile-web-app-title" content="Triage">
+<meta name="theme-color" content="#455A7E">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  html,body{margin:0;height:100%;background:#455A7E;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+  body{display:grid;place-items:center;text-align:center}
+  a{color:#fff}
+</style>
+</head>
+<body>
+<div><div style="font-size:22px;font-weight:800">Triage</div>
+<p style="opacity:.8">Opening… <a id="go" href="#">tap here</a> if nothing happens.</p></div>
+<script>
+  // Paste your Apps Script web app URL (ends in /exec) here:
+  var APP_URL = 'https://script.google.com/macros/s/AKfycbxyoNVgUREWFvel1Zn5QGl-l1JyFq9cERh4OB4kEq57HDXkPMf_9uAK5RAeWdAk-QULZg/exec';
+  document.getElementById('go').href = APP_URL;
+  if (APP_URL.indexOf('http') === 0) location.replace(APP_URL);
+</script>
+</body>
+</html>
